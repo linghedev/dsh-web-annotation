@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "HXwHSJS",
-  "homepage": "https://github.com/aiShuiJiaoDeXioShou/dsh-web-annotation#readme",
+  "homepage": "https://github.com/linghedev/dsh-web-annotation#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aiShuiJiaoDeXioShou/dsh-web-annotation.git"
+    "url": "git+https://github.com/linghedev/dsh-web-annotation.git"
   },
   "bugs": {
-    "url": "https://github.com/aiShuiJiaoDeXioShou/dsh-web-annotation/issues"
+    "url": "https://github.com/linghedev/dsh-web-annotation/issues"
   },
   "keywords": [
     "dsh-plugin",

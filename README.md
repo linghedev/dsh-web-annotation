@@ -43,7 +43,7 @@
 
 ```sh
 dsh plugin --profile <profile> add \
-  https://github.com/aiShuiJiaoDeXioShou/dsh-web-annotation/releases/download/v0.2.3/dsh-web-annotation-0.2.3.tgz
+  https://github.com/linghedev/dsh-web-annotation/releases/download/v0.2.3/dsh-web-annotation-0.2.3.tgz
 ```
 
 安装/更新后重启 DSH。
@@ -51,7 +51,7 @@ dsh plugin --profile <profile> add \
 ### 方式 B：从源码安装（本 fork）
 
 ```sh
-git clone git@github.com:aiShuiJiaoDeXioShou/dsh-web-annotation.git
+git clone git@github.com:linghedev/dsh-web-annotation.git
 cd dsh-web-annotation
 npm ci
 npm run build          # 生成 client/client.js
